@@ -5,7 +5,7 @@ title: Most announced competitions
 ## Most announced competitions
 This statistic shows people who announced the most competitions.
 
-*Generated on 28 November 2026*
+*Generated on 29 November 2026*
 
 | Person | Announced competitions |
 | --- | --- |
