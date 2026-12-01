@@ -5,11 +5,12 @@ title: Announcement processing time by month
 ## Announcement processing time by month
 This statistic shows the average processing time between confirming competition by WCA Delegate and announcing it by the WCAT.
 
-*Generated on 30 November 2026*
+*Generated on 01 December 2026*
 
 | Month | Announcement processing time (hours) |
 | --- | --- |
-| 2026-11 | 8.58 |
+| 2026-12 | 18.29 |
+| 2026-11 | 8.59 |
 | 2026-10 | 7.89 |
 | 2026-09 | 7.09 |
 | 2026-08 | 5.26 |
@@ -22,4 +23,3 @@ This statistic shows the average processing time between confirming competition 
 | 2026-01 | 31.23 |
 | 2025-12 | 34.04 |
 | 2025-11 | 26.25 |
-| 2025-10 | 32.34 |
