@@ -5,7 +5,7 @@ title: Delegated a competition in most countries
 ## Delegated a competition in most countries
 This statistic shows the delegates who have delegated a competition in most countries. Multi-location FMC competitions are excluded.
 
-*Generated on 03 December 2026*
+*Generated on 04 December 2026*
 
 | Name | Countries |
 | --- | --- |
@@ -17,6 +17,7 @@ This statistic shows the delegates who have delegated a competition in most coun
 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) | 13 |
 | [Jordan Crippa](https://www.worldcubeassociation.org/persons/2019CRIP01) | 13 |
 | [Akash Rupela](https://www.worldcubeassociation.org/persons/2012RUPE01) | 12 |
+| [Vincenzo Maria Gammino](https://www.worldcubeassociation.org/persons/2016GAMM01) | 11 |
 | [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) | 10 |
 | [Ming Zheng (郑鸣)](https://www.worldcubeassociation.org/persons/2009ZHEN11) | 10 |
 | [Natán Riggenbach](https://www.worldcubeassociation.org/persons/2011RIGG03) | 10 |
@@ -24,7 +25,6 @@ This statistic shows the delegates who have delegated a competition in most coun
 | [Oleg Gritsenko](https://www.worldcubeassociation.org/persons/2011GRIT01) | 10 |
 | [Philippe Virouleau](https://www.worldcubeassociation.org/persons/2008VIRO01) | 10 |
 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) | 10 |
-| [Vincenzo Maria Gammino](https://www.worldcubeassociation.org/persons/2016GAMM01) | 10 |
 | [Guido Dipietro](https://www.worldcubeassociation.org/persons/2013DIPI01) | 9 |
 | [Anders Larsson](https://www.worldcubeassociation.org/persons/2003LARS01) | 9 |
 | [Daniel Vædele Egdal](https://www.worldcubeassociation.org/persons/2013EGDA01) | 9 |
@@ -48,6 +48,7 @@ This statistic shows the delegates who have delegated a competition in most coun
 | [James Molloy](https://www.worldcubeassociation.org/persons/2011MOLL01) | 6 |
 | [Ton Dennenbroek](https://www.worldcubeassociation.org/persons/2003DENN01) | 6 |
 | [Adrián Ramírez](https://www.worldcubeassociation.org/persons/2013RAMI02) | 6 |
+| [Tommaso Raposio](https://www.worldcubeassociation.org/persons/2014RAPO01) | 6 |
 | [Wilson Alvis (陈智胜)](https://www.worldcubeassociation.org/persons/2011ALVI01) | 6 |
 | [Joel Hernández](https://www.worldcubeassociation.org/persons/2007HERN02) | 6 |
 | [Ulrik Bredland](https://www.worldcubeassociation.org/persons/2012BRED01) | 6 |
@@ -61,7 +62,6 @@ This statistic shows the delegates who have delegated a competition in most coun
 | [Ada Cooke](https://www.worldcubeassociation.org/persons/2020COOK03) | 6 |
 | [Lars Vandenbergh](https://www.worldcubeassociation.org/persons/2003VAND01) | 5 |
 | [Bence Barát](https://www.worldcubeassociation.org/persons/2008BARA01) | 5 |
-| [Tommaso Raposio](https://www.worldcubeassociation.org/persons/2014RAPO01) | 5 |
 | [Dániel Varga](https://www.worldcubeassociation.org/persons/2008VARG01) | 5 |
 | [Ivan Lew Yi Wen (刘义文)](https://www.worldcubeassociation.org/persons/2012WENI01) | 5 |
 | [Luis David Hernández Mejía](https://www.worldcubeassociation.org/persons/2017MEJI03) | 5 |
@@ -125,6 +125,7 @@ This statistic shows the delegates who have delegated a competition in most coun
 | [Oliver Hexter](https://www.worldcubeassociation.org/persons/2022HEXT01) | 4 |
 | [Xabier Monsalve](https://www.worldcubeassociation.org/persons/2021MONS01) | 4 |
 | [Rayan Parmar](https://www.worldcubeassociation.org/persons/2022PARM03) | 4 |
+| [Kelvin Githiari Waturi](https://www.worldcubeassociation.org/persons/2023GITH01) | 4 |
 | [Rui-Jun Liu (劉睿鈞)](https://www.worldcubeassociation.org/persons/2011LIUR02) | 3 |
 | [Nathan Dwyer](https://www.worldcubeassociation.org/persons/2011DWYE02) | 3 |
 | [Pedro Miranda Moreira](https://www.worldcubeassociation.org/persons/2014MORE05) | 3 |
@@ -340,6 +341,7 @@ This statistic shows the delegates who have delegated a competition in most coun
 | [Francisco Thales Rocha Sousa](https://www.worldcubeassociation.org/persons/2013SOUS03) | 2 |
 | [Oliver Wheat](https://www.worldcubeassociation.org/persons/2016WHEA01) | 2 |
 | [Axel Flordal](https://www.worldcubeassociation.org/persons/2016FLOR24) | 2 |
+| [Kemi Awe](https://www.worldcubeassociation.org/persons/2019AWEK01) | 2 |
 | [Daniel Houghton](https://www.worldcubeassociation.org/persons/2016HOUG03) | 2 |
 | [Adam Zamora](https://www.worldcubeassociation.org/persons/2004ZAMO01) | 2 |
 | [Alex Mutch](https://www.worldcubeassociation.org/persons/2014MUTC01) | 2 |
@@ -433,7 +435,6 @@ This statistic shows the delegates who have delegated a competition in most coun
 | [Lucian Mihai Cremeneanu](https://www.worldcubeassociation.org/persons/2023CREM01) | 2 |
 | [Karol Ľupták](https://www.worldcubeassociation.org/persons/2023UPTA01) | 2 |
 | [Jason Chang (章維祐)](https://www.worldcubeassociation.org/persons/2023CHAN15) | 2 |
-| [Kelvin Githiari Waturi](https://www.worldcubeassociation.org/persons/2023GITH01) | 2 |
 | [Roger Nataniel Issassa dos Santos](https://www.worldcubeassociation.org/persons/2023SANT32) | 2 |
 | [Antonio Gerardo de Castro Costa Filho](https://www.worldcubeassociation.org/persons/2023FILH05) | 2 |
 | [Hung Lo (羅鴻)](https://www.worldcubeassociation.org/persons/2009LOHU01) | 2 |

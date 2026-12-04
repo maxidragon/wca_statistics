@@ -5,11 +5,11 @@ title: Results posting processing time by month
 ## Results posting processing time by month
 This statistic shows the average time between the submission and posting of results for each month, calculated in hours.
 
-*Generated on 03 December 2026*
+*Generated on 04 December 2026*
 
 | Month | Results processing time (hours) |
 | --- | --- |
-| 2026-12 | 4.00 |
+| 2026-12 | 3.48 |
 | 2026-11 | 3.06 |
 | 2026-10 | 1.76 |
 | 2026-09 | 1.53 |
@@ -22,4 +22,4 @@ This statistic shows the average time between the submission and posting of resu
 | 2026-02 | 5.42 |
 | 2026-01 | 7.34 |
 | 2025-12 | 4.94 |
-| 2025-11 | 5.69 |
+| 2025-11 | 5.68 |
