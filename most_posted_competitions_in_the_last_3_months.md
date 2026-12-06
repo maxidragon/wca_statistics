@@ -5,7 +5,7 @@ title: Most posted competitions in the last 3 months
 ## Most posted competitions in the last 3 months
 This statistic shows people who posted the most competitions in the last 3 months.
 
-*Generated on 05 December 2026*
+*Generated on 06 December 2026*
 
 | Person | Posted competitions |
 | --- | --- |
@@ -20,8 +20,8 @@ This statistic shows people who posted the most competitions in the last 3 month
 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 20 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 19 |
 | [James Ballantine](https://www.worldcubeassociation.org/persons/2018BALL01) | 16 |
-| [James Wang (王俊杰)](https://www.worldcubeassociation.org/persons/2015WANG87) | 15 |
 | [Manu Vereecken](https://www.worldcubeassociation.org/persons/2010VERE01) | 15 |
+| [James Wang (王俊杰)](https://www.worldcubeassociation.org/persons/2015WANG87) | 12 |
 | [Pranav Dandgaval](https://www.worldcubeassociation.org/persons/2017DAND01) | 12 |
 | [Nguyễn Hải Dương](https://www.worldcubeassociation.org/persons/2018DUON07) | 11 |
 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) | 10 |

@@ -5,18 +5,18 @@ title: Most announced competitions in the last 3 months
 ## Most announced competitions in the last 3 months
 This statistic shows people who announced the most competitions in the last 3 months.
 
-*Generated on 05 December 2026*
+*Generated on 06 December 2026*
 
 | Person | Announced competitions |
 | --- | --- |
-| [Trenton Cuzick](https://www.worldcubeassociation.org/persons/2017CUZI01) | 229 |
-| [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 219 |
-| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 155 |
-| [Javid Nabizade](https://www.worldcubeassociation.org/persons/2015NABI01) | 92 |
+| [Trenton Cuzick](https://www.worldcubeassociation.org/persons/2017CUZI01) | 227 |
+| [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 214 |
+| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 152 |
+| [Javid Nabizade](https://www.worldcubeassociation.org/persons/2015NABI01) | 90 |
 | [Tristan Patrick](https://www.worldcubeassociation.org/persons/2016PATR03) | 87 |
 | [Jameson R. Sramek](https://www.worldcubeassociation.org/persons/2023SRAM01) | 77 |
-| [Matyáš Krejcárek](https://www.worldcubeassociation.org/persons/2023KREJ01) | 59 |
-| [Shain Papalotl Longbehn](https://www.worldcubeassociation.org/persons/2020LONG05) | 43 |
+| [Matyáš Krejcárek](https://www.worldcubeassociation.org/persons/2023KREJ01) | 58 |
+| [Shain Papalotl Longbehn](https://www.worldcubeassociation.org/persons/2020LONG05) | 42 |
 | [Lars Johan Folde](https://www.worldcubeassociation.org/persons/2018FOLD01) | 7 |
 | [Zeke Mackay](https://www.worldcubeassociation.org/persons/2015MACK06) | 4 |
 | [Chris Martin](https://www.worldcubeassociation.org/persons/2013MART03) | 3 |
