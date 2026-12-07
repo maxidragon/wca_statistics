@@ -5,7 +5,7 @@ title: Delegated a competition in most countries
 ## Delegated a competition in most countries
 This statistic shows the delegates who have delegated a competition in most countries. Multi-location FMC competitions are excluded.
 
-*Generated on 06 December 2026*
+*Generated on 07 December 2026*
 
 | Name | Countries |
 | --- | --- |
@@ -302,7 +302,6 @@ This statistic shows the delegates who have delegated a competition in most coun
 | [Carlos Ricardo Chin Dzul](https://www.worldcubeassociation.org/persons/2014DZUL02) | 2 |
 | [Piotr Trząski](https://www.worldcubeassociation.org/persons/2012TRZA01) | 2 |
 | [Arthur Garcin](https://www.worldcubeassociation.org/persons/2014GARC27) | 2 |
-| [Bernardo Leite da Cunha](https://www.worldcubeassociation.org/persons/2016CUNH01) | 2 |
 | [Ben Bergen](https://www.worldcubeassociation.org/persons/2015BERG10) | 2 |
 | [Alex Asbery](https://www.worldcubeassociation.org/persons/2013ASBE01) | 2 |
 | [Radosław Drozdowicz](https://www.worldcubeassociation.org/persons/2012DROZ02) | 2 |
@@ -369,7 +368,6 @@ This statistic shows the delegates who have delegated a competition in most coun
 | [Swami Srinivasan](https://www.worldcubeassociation.org/persons/2015SRIN02) | 2 |
 | [Egdar Castillo](https://www.worldcubeassociation.org/persons/2017CAST48) | 2 |
 | [Michael Eleftheriades](https://www.worldcubeassociation.org/persons/2017ELEF02) | 2 |
-| [Estheban Heredia](https://www.worldcubeassociation.org/persons/2017HERE02) | 2 |
 | [Thales Araújo de Souza](https://www.worldcubeassociation.org/persons/2017SOUZ14) | 2 |
 | [Vianne Chang](https://www.worldcubeassociation.org/persons/2017CHAN47) | 2 |
 | [Han Wu (吳翰)](https://www.worldcubeassociation.org/persons/2008WUHA01) | 2 |

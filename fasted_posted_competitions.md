@@ -5,11 +5,12 @@ title: Fasted posted competitions
 ## Fasted posted competitions
 This statistic shows the competitions that were posted the fastest after last schedule activity ended. The difference is calculated in hours.
 
-*Generated on 06 December 2026*
+*Generated on 07 December 2026*
 
 | Difference in hours | Competition ID | Posted by | Delegates |
 | --- | --- | --- | --- |
 | -6.3797 | [UnorthodoxBlocksWisconsin2025](https://www.worldcubeassociation.org/competitions/UnorthodoxBlocksWisconsin2025) | [Zain Behzaad](https://www.worldcubeassociation.org/persons/2019BEHZ01) | [Joshua Feran](https://www.worldcubeassociation.org/persons/2011FERA01), [Zeke Mackay](https://www.worldcubeassociation.org/persons/2015MACK06), [Simon Kellum](https://www.worldcubeassociation.org/persons/2016KELL12), [Carter Kucala](https://www.worldcubeassociation.org/persons/2015KUCA01) |
+| -5.7744 | [SFRAASideOpen2026](https://www.worldcubeassociation.org/competitions/SFRAASideOpen2026) | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | [Diogo Miguel Alves Guerreiro](https://www.worldcubeassociation.org/persons/2019GUER03), [Leonardo Nobre Homan](https://www.worldcubeassociation.org/persons/2023HOMA04) |
 | -5.3342 | [GACubersWarmUp2024](https://www.worldcubeassociation.org/competitions/GACubersWarmUp2024) | [Jacob Ambrose](https://www.worldcubeassociation.org/persons/2010AMBR01) | [Katie Hull](https://www.worldcubeassociation.org/persons/2010HULL01), [Jacob Ambrose](https://www.worldcubeassociation.org/persons/2010AMBR01), [Raymond Goslow](https://www.worldcubeassociation.org/persons/2014GOSL01), [Clay Moore](https://www.worldcubeassociation.org/persons/2017MOOR03) |
 | -3.2889 | [DakshCubeOpen2019](https://www.worldcubeassociation.org/competitions/DakshCubeOpen2019) | [Daniel M. James](https://www.worldcubeassociation.org/persons/2012JAME04) | [Daniel M. James](https://www.worldcubeassociation.org/persons/2012JAME04) |
 | -2.9500 | [Ibague2024](https://www.worldcubeassociation.org/competitions/Ibague2024) | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | [Dennis Rosero](https://www.worldcubeassociation.org/persons/2010ROSE03), [Haiver Lenin Reyes Garcia](https://www.worldcubeassociation.org/persons/2017GARC48) |
@@ -28,4 +29,3 @@ This statistic shows the competitions that were posted the fastest after last sc
 | -1.8725 | [5BLDMadnessSuwon2024](https://www.worldcubeassociation.org/competitions/5BLDMadnessSuwon2024) | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | [Jae Park](https://www.worldcubeassociation.org/persons/2015PARK24) |
 | -1.8578 | [VillapinzonalCuboOpenII2024](https://www.worldcubeassociation.org/competitions/VillapinzonalCuboOpenII2024) | [Jason Chang (章維祐)](https://www.worldcubeassociation.org/persons/2023CHAN15) | [Dennis Rosero](https://www.worldcubeassociation.org/persons/2010ROSE03), [Manuel Popayán](https://www.worldcubeassociation.org/persons/2017POPA01) |
 | -1.8292 | [ManchesterSpring2025](https://www.worldcubeassociation.org/competitions/ManchesterSpring2025) | [Zain Behzaad](https://www.worldcubeassociation.org/persons/2019BEHZ01) | [Nevins Chan Pak Hoong (陈百鸿)](https://www.worldcubeassociation.org/persons/2010CHAN20), [AJ Nicholls](https://www.worldcubeassociation.org/persons/2015NICH04), [Ryan Eckersley](https://www.worldcubeassociation.org/persons/2019ECKE02) |
-| -1.8128 | [QubesDonLieBursa2022](https://www.worldcubeassociation.org/competitions/QubesDonLieBursa2022) | [Jungwoo Kim (김정우)](https://www.worldcubeassociation.org/persons/2014KIMJ02) | [Ömer Çetinkaya](https://www.worldcubeassociation.org/persons/2013CETI01) |
