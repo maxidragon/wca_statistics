@@ -3,7 +3,7 @@ layout: default
 title: Active team members by country
 ---
 ## Active team members by country
-*Generated on 14 December 2026*
+*Generated on 15 December 2026*
 
 | Country | Number of active team members |
 | --- | --- |
@@ -23,6 +23,7 @@ title: Active team members by country
 | South Africa | 2 |
 | Vietnam | 2 |
 | Macau | 2 |
+| Switzerland | 2 |
 | Portugal | 2 |
 | Hungary | 2 |
 | Malaysia | 2 |
@@ -36,7 +37,6 @@ title: Active team members by country
 | Singapore | 1 |
 | Colombia | 1 |
 | Bolivia | 1 |
-| Switzerland | 1 |
 | Ireland | 1 |
 | Brazil | 1 |
 | New Zealand | 1 |
