@@ -5,17 +5,17 @@ title: Most posted competitions in the last 3 months
 ## Most posted competitions in the last 3 months
 This statistic shows people who posted the most competitions in the last 3 months.
 
-*Generated on 15 December 2026*
+*Generated on 16 December 2026*
 
 | Person | Posted competitions |
 | --- | --- |
-| [Doug Li](https://www.worldcubeassociation.org/persons/2003LIDO01) | 231 |
+| [Doug Li](https://www.worldcubeassociation.org/persons/2003LIDO01) | 233 |
 | [Leia Jiang](https://www.worldcubeassociation.org/persons/2014JIAN10) | 183 |
-| [Tsukasa Sano (佐野司)](https://www.worldcubeassociation.org/persons/2022SANO02) | 152 |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 148 |
+| [Tsukasa Sano (佐野司)](https://www.worldcubeassociation.org/persons/2022SANO02) | 156 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 152 |
 | [Josias Milan Sirpa Pinto](https://www.worldcubeassociation.org/persons/2017PINT05) | 89 |
-| [Thomas Reinke](https://www.worldcubeassociation.org/persons/2018REIN04) | 31 |
 | [Zain Behzaad](https://www.worldcubeassociation.org/persons/2019BEHZ01) | 28 |
+| [Thomas Reinke](https://www.worldcubeassociation.org/persons/2018REIN04) | 28 |
 | [Marco Yang (杨柯辰)](https://www.worldcubeassociation.org/persons/2017YANG62) | 27 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 26 |
 | [James Ballantine](https://www.worldcubeassociation.org/persons/2018BALL01) | 16 |

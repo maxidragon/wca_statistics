@@ -5,7 +5,7 @@ title: Most announced competitions
 ## Most announced competitions
 This statistic shows people who announced the most competitions.
 
-*Generated on 15 December 2026*
+*Generated on 16 December 2026*
 
 | Person | Announced competitions |
 | --- | --- |
@@ -29,9 +29,9 @@ This statistic shows people who announced the most competitions.
 | [Olivér Perge](https://www.worldcubeassociation.org/persons/2007PERG01) | 396 |
 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) | 358 |
 | [Henrik Buus Aagaard](https://www.worldcubeassociation.org/persons/2006BUUS01) | 347 |
-| [Trenton Cuzick](https://www.worldcubeassociation.org/persons/2017CUZI01) | 335 |
+| [Trenton Cuzick](https://www.worldcubeassociation.org/persons/2017CUZI01) | 336 |
+| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 314 |
 | [Natán Riggenbach](https://www.worldcubeassociation.org/persons/2011RIGG03) | 313 |
-| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 312 |
 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 253 |
 | [Bob Burton](https://www.worldcubeassociation.org/persons/2003BURT01) | 249 |
 | [Lars Johan Folde](https://www.worldcubeassociation.org/persons/2018FOLD01) | 249 |
