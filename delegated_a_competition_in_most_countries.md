@@ -5,7 +5,7 @@ title: Delegated a competition in most countries
 ## Delegated a competition in most countries
 This statistic shows the delegates who have delegated a competition in most countries. Multi-location FMC competitions are excluded.
 
-*Generated on 19 December 2026*
+*Generated on 20 December 2026*
 
 | Name | Countries |
 | --- | --- |
@@ -14,8 +14,8 @@ This statistic shows the delegates who have delegated a competition in most coun
 | [Peter Hugosson-Miller](https://www.worldcubeassociation.org/persons/2021HUGO01) | 16 |
 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) | 15 |
 | [Simone Cantarelli](https://www.worldcubeassociation.org/persons/2012CANT02) | 15 |
+| [Jordan Crippa](https://www.worldcubeassociation.org/persons/2019CRIP01) | 14 |
 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) | 13 |
-| [Jordan Crippa](https://www.worldcubeassociation.org/persons/2019CRIP01) | 13 |
 | [Akash Rupela](https://www.worldcubeassociation.org/persons/2012RUPE01) | 12 |
 | [Vincenzo Maria Gammino](https://www.worldcubeassociation.org/persons/2016GAMM01) | 11 |
 | [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) | 10 |
