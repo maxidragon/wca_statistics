@@ -5,7 +5,7 @@ title: Most posted competitions in the last 3 months
 ## Most posted competitions in the last 3 months
 This statistic shows people who posted the most competitions in the last 3 months.
 
-*Generated on 20 December 2026*
+*Generated on 21 December 2026*
 
 | Person | Posted competitions |
 | --- | --- |
@@ -16,7 +16,7 @@ This statistic shows people who posted the most competitions in the last 3 month
 | [Josias Milan Sirpa Pinto](https://www.worldcubeassociation.org/persons/2017PINT05) | 90 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 28 |
 | [Marco Yang (杨柯辰)](https://www.worldcubeassociation.org/persons/2017YANG62) | 27 |
-| [Zain Behzaad](https://www.worldcubeassociation.org/persons/2019BEHZ01) | 22 |
+| [Zain Behzaad](https://www.worldcubeassociation.org/persons/2019BEHZ01) | 18 |
 | [James Ballantine](https://www.worldcubeassociation.org/persons/2018BALL01) | 16 |
 | [Thomas Reinke](https://www.worldcubeassociation.org/persons/2018REIN04) | 15 |
 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 13 |
