@@ -3,7 +3,7 @@ layout: default
 title: Active team members by country
 ---
 ## Active team members by country
-*Generated on 21 December 2026*
+*Generated on 22 December 2026*
 
 | Country | Number of active team members |
 | --- | --- |
@@ -11,15 +11,15 @@ title: Active team members by country
 | India | 21 |
 | United Kingdom | 12 |
 | Poland | 12 |
-| Australia | 11 |
+| Australia | 10 |
 | Germany | 9 |
 | China | 8 |
 | Canada | 8 |
 | Spain | 5 |
 | Norway | 5 |
 | Netherlands | 5 |
-| France | 5 |
 | Belgium | 4 |
+| France | 4 |
 | South Africa | 2 |
 | Vietnam | 2 |
 | Macau | 2 |

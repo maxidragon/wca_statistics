@@ -5,7 +5,7 @@ title: Delegated a competition in most countries
 ## Delegated a competition in most countries
 This statistic shows the delegates who have delegated a competition in most countries. Multi-location FMC competitions are excluded.
 
-*Generated on 21 December 2026*
+*Generated on 22 December 2026*
 
 | Name | Countries |
 | --- | --- |
@@ -360,6 +360,7 @@ This statistic shows the delegates who have delegated a competition in most coun
 | [Braden Richards](https://www.worldcubeassociation.org/persons/2017RICH02) | 2 |
 | [Seán O'Toole](https://www.worldcubeassociation.org/persons/2017OTOO03) | 2 |
 | [Aedan Bryant](https://www.worldcubeassociation.org/persons/2017BRYA06) | 2 |
+| [Bryan Eng](https://www.worldcubeassociation.org/persons/2017ENGB01) | 2 |
 | [Kritika KC](https://www.worldcubeassociation.org/persons/2017KCKR01) | 2 |
 | [Sukesh Kumar](https://www.worldcubeassociation.org/persons/2017KUMA30) | 2 |
 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 2 |

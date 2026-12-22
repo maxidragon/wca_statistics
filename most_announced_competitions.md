@@ -5,7 +5,7 @@ title: Most announced competitions
 ## Most announced competitions
 This statistic shows people who announced the most competitions.
 
-*Generated on 21 December 2026*
+*Generated on 22 December 2026*
 
 | Person | Announced competitions |
 | --- | --- |
@@ -28,11 +28,11 @@ This statistic shows people who announced the most competitions.
 | [Lisa Leukemans](https://www.worldcubeassociation.org/persons/2021LEUK01) | 408 |
 | [Olivér Perge](https://www.worldcubeassociation.org/persons/2007PERG01) | 396 |
 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) | 358 |
+| [Trenton Cuzick](https://www.worldcubeassociation.org/persons/2017CUZI01) | 350 |
 | [Henrik Buus Aagaard](https://www.worldcubeassociation.org/persons/2006BUUS01) | 347 |
-| [Trenton Cuzick](https://www.worldcubeassociation.org/persons/2017CUZI01) | 346 |
-| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 317 |
+| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 322 |
 | [Natán Riggenbach](https://www.worldcubeassociation.org/persons/2011RIGG03) | 313 |
-| [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 258 |
+| [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 274 |
 | [Bob Burton](https://www.worldcubeassociation.org/persons/2003BURT01) | 249 |
 | [Lars Johan Folde](https://www.worldcubeassociation.org/persons/2018FOLD01) | 249 |
 | [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) | 247 |
@@ -43,7 +43,7 @@ This statistic shows people who announced the most competitions.
 | [Javid Nabizade](https://www.worldcubeassociation.org/persons/2015NABI01) | 201 |
 | [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 197 |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 171 |
-| [Jameson R. Sramek](https://www.worldcubeassociation.org/persons/2023SRAM01) | 150 |
+| [Jameson R. Sramek](https://www.worldcubeassociation.org/persons/2023SRAM01) | 151 |
 | [Henry Savich](https://www.worldcubeassociation.org/persons/2013SAVI01) | 145 |
 | WCA Board | 119 |
 | [Ethan Pride](https://www.worldcubeassociation.org/persons/2014PRID01) | 117 |
