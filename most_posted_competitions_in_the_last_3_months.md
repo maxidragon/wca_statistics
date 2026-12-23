@@ -5,7 +5,7 @@ title: Most posted competitions in the last 3 months
 ## Most posted competitions in the last 3 months
 This statistic shows people who posted the most competitions in the last 3 months.
 
-*Generated on 22 December 2026*
+*Generated on 23 December 2026*
 
 | Person | Posted competitions |
 | --- | --- |
@@ -22,8 +22,8 @@ This statistic shows people who posted the most competitions in the last 3 month
 | [Thomas Reinke](https://www.worldcubeassociation.org/persons/2018REIN04) | 15 |
 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) | 10 |
 | [Manu Vereecken](https://www.worldcubeassociation.org/persons/2010VERE01) | 10 |
-| [James Wang (王俊杰)](https://www.worldcubeassociation.org/persons/2015WANG87) | 9 |
 | [Pranav Dandgaval](https://www.worldcubeassociation.org/persons/2017DAND01) | 8 |
+| [James Wang (王俊杰)](https://www.worldcubeassociation.org/persons/2015WANG87) | 8 |
 | [Nguyễn Hải Dương](https://www.worldcubeassociation.org/persons/2018DUON07) | 7 |
 | [James Golding](https://www.worldcubeassociation.org/persons/2017GOLD02) | 7 |
 | [Jason Chang (章維祐)](https://www.worldcubeassociation.org/persons/2023CHAN15) | 6 |

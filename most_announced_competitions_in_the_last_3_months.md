@@ -5,12 +5,12 @@ title: Most announced competitions in the last 3 months
 ## Most announced competitions in the last 3 months
 This statistic shows people who announced the most competitions in the last 3 months.
 
-*Generated on 22 December 2026*
+*Generated on 23 December 2026*
 
 | Person | Announced competitions |
 | --- | --- |
-| [Trenton Cuzick](https://www.worldcubeassociation.org/persons/2017CUZI01) | 247 |
-| [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 232 |
+| [Trenton Cuzick](https://www.worldcubeassociation.org/persons/2017CUZI01) | 244 |
+| [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 229 |
 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 129 |
 | [Tristan Patrick](https://www.worldcubeassociation.org/persons/2016PATR03) | 85 |
 | [Jameson R. Sramek](https://www.worldcubeassociation.org/persons/2023SRAM01) | 81 |
