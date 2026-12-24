@@ -5,7 +5,7 @@ title: Most posted competitions overall
 ## Most posted competitions overall
 This statistic shows people who posted the most competitions.
 
-*Generated on 23 December 2026*
+*Generated on 24 December 2026*
 
 | Person | Posted competitions |
 | --- | --- |
@@ -43,7 +43,7 @@ This statistic shows people who posted the most competitions.
 | [Timo Norrkniivilä](https://www.worldcubeassociation.org/persons/2017NORR01) | 184 |
 | [Leia Jiang](https://www.worldcubeassociation.org/persons/2014JIAN10) | 183 |
 | [Modest Podzolkin](https://www.worldcubeassociation.org/persons/2017PODZ01) | 179 |
-| [Tsukasa Sano (佐野司)](https://www.worldcubeassociation.org/persons/2022SANO02) | 164 |
+| [Tsukasa Sano (佐野司)](https://www.worldcubeassociation.org/persons/2022SANO02) | 168 |
 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) | 161 |
 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 159 |
 | [Manu Vereecken](https://www.worldcubeassociation.org/persons/2010VERE01) | 159 |

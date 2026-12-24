@@ -5,29 +5,29 @@ title: Most posted competitions in the last 3 months
 ## Most posted competitions in the last 3 months
 This statistic shows people who posted the most competitions in the last 3 months.
 
-*Generated on 23 December 2026*
+*Generated on 24 December 2026*
 
 | Person | Posted competitions |
 | --- | --- |
 | [Doug Li](https://www.worldcubeassociation.org/persons/2003LIDO01) | 244 |
 | [Leia Jiang](https://www.worldcubeassociation.org/persons/2014JIAN10) | 183 |
 | [Tsukasa Sano (佐野司)](https://www.worldcubeassociation.org/persons/2022SANO02) | 164 |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 159 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 158 |
 | [Josias Milan Sirpa Pinto](https://www.worldcubeassociation.org/persons/2017PINT05) | 93 |
 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) | 35 |
 | [Marco Yang (杨柯辰)](https://www.worldcubeassociation.org/persons/2017YANG62) | 27 |
-| [Zain Behzaad](https://www.worldcubeassociation.org/persons/2019BEHZ01) | 18 |
-| [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 16 |
 | [James Ballantine](https://www.worldcubeassociation.org/persons/2018BALL01) | 16 |
-| [Thomas Reinke](https://www.worldcubeassociation.org/persons/2018REIN04) | 15 |
+| [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 15 |
+| [Zain Behzaad](https://www.worldcubeassociation.org/persons/2019BEHZ01) | 15 |
 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) | 10 |
 | [Manu Vereecken](https://www.worldcubeassociation.org/persons/2010VERE01) | 10 |
 | [Pranav Dandgaval](https://www.worldcubeassociation.org/persons/2017DAND01) | 8 |
-| [James Wang (王俊杰)](https://www.worldcubeassociation.org/persons/2015WANG87) | 8 |
+| [Thomas Reinke](https://www.worldcubeassociation.org/persons/2018REIN04) | 8 |
 | [Nguyễn Hải Dương](https://www.worldcubeassociation.org/persons/2018DUON07) | 7 |
 | [James Golding](https://www.worldcubeassociation.org/persons/2017GOLD02) | 7 |
-| [Jason Chang (章維祐)](https://www.worldcubeassociation.org/persons/2023CHAN15) | 6 |
+| [James Wang (王俊杰)](https://www.worldcubeassociation.org/persons/2015WANG87) | 6 |
 | [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) | 4 |
+| [Jason Chang (章維祐)](https://www.worldcubeassociation.org/persons/2023CHAN15) | 4 |
 | [Sukesh Kumar](https://www.worldcubeassociation.org/persons/2017KUMA30) | 3 |
 | [Scott Hunter](https://www.worldcubeassociation.org/persons/2024HUNT04) | 2 |
 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) | 1 |
