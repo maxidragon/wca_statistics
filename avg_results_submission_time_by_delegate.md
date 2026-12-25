@@ -5,7 +5,7 @@ title: Average results submission time by delegate
 ## Average results submission time by delegate
 This statistic shows the average results submission time by delegate, time is calculated between last schedule activity and results submission time.
 
-*Generated on 24 December 2026*
+*Generated on 25 December 2026*
 
 | Name | Average time |
 | --- | --- |
@@ -71,11 +71,10 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Shanglin Ye](https://www.worldcubeassociation.org/persons/2013YESH01) | 5.21299070 |
 | [Daniel Vædele Egdal](https://www.worldcubeassociation.org/persons/2013EGDA01) | 5.40643211 |
 | [Xabier Monsalve](https://www.worldcubeassociation.org/persons/2021MONS01) | 5.43517778 |
-| [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) | 5.51556944 |
 | [Rasmus Händén](https://www.worldcubeassociation.org/persons/2016HAND04) | 5.89593529 |
-| [Tomi Ronkainen](https://www.worldcubeassociation.org/persons/2012RONK01) | 5.90588369 |
 | [Jay Benedict Alfaras](https://www.worldcubeassociation.org/persons/2009ALFA01) | 5.94560000 |
 | [Lucas Dantas de Sousa](https://www.worldcubeassociation.org/persons/2022SOUS04) | 5.99475000 |
+| [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) | 6.00657459 |
 | [Matías Ponte](https://www.worldcubeassociation.org/persons/2018PONT03) | 6.05691600 |
 | [Billie Hammill](https://www.worldcubeassociation.org/persons/2015HAMM01) | 6.14240000 |
 | [Christian Sachgau](https://www.worldcubeassociation.org/persons/2018SACH03) | 6.26775455 |
@@ -83,6 +82,7 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Abby Newlander](https://www.worldcubeassociation.org/persons/2023NEWL01) | 6.36428889 |
 | [Malte Oliver Bøgh Kjøller](https://www.worldcubeassociation.org/persons/2018KJOL01) | 6.41955310 |
 | [Gijs Peletier](https://www.worldcubeassociation.org/persons/2018PELE01) | 6.50980400 |
+| [Tomi Ronkainen](https://www.worldcubeassociation.org/persons/2012RONK01) | 6.52899366 |
 | [Raphaël Pihet](https://www.worldcubeassociation.org/persons/2011PIHE01) | 6.90780000 |
 | [Callum James Goodyear-Jørgensen](https://www.worldcubeassociation.org/persons/2012GOOD02) | 7.00386338 |
 | [Michael Zheng](https://www.worldcubeassociation.org/persons/2015ZHEN17) | 7.14355287 |
@@ -122,7 +122,6 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Mairi Rigg](https://www.worldcubeassociation.org/persons/2025RIGG02) | 9.88783333 |
 | [Felipe Baldívio Freires](https://www.worldcubeassociation.org/persons/2011FREI01) | 10.08500000 |
 | [Fatima Gulab](https://www.worldcubeassociation.org/persons/2015GULA01) | 10.10392500 |
-| [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) | 10.12944149 |
 | [Sebastiano Tronto](https://www.worldcubeassociation.org/persons/2011TRON02) | 10.13350727 |
 | [Chatchawan Jaruwattanakun (ชัชวาลย์ จารุวัฒนกุล)](https://www.worldcubeassociation.org/persons/2009JARU02) | 10.14265000 |
 | [Kaoushik Murugan](https://www.worldcubeassociation.org/persons/2013MURU01) | 10.22740476 |
@@ -134,6 +133,7 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Bruno Damacena](https://www.worldcubeassociation.org/persons/2017DAMA01) | 10.90908077 |
 | [Delphine Tran](https://www.worldcubeassociation.org/persons/2017TRAN24) | 10.92602857 |
 | [Radu Făciu](https://www.worldcubeassociation.org/persons/2009FACI01) | 10.98335000 |
+| [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) | 11.01636842 |
 | [Cláudio Vidal da Silva Morais](https://www.worldcubeassociation.org/persons/2023MORA23) | 11.03960000 |
 | [Guido Dipietro](https://www.worldcubeassociation.org/persons/2013DIPI01) | 11.11369367 |
 | [Sakae Tokuda (徳田栄)](https://www.worldcubeassociation.org/persons/2006TOKU01) | 11.15963333 |
@@ -160,26 +160,25 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Peter Hugosson-Miller](https://www.worldcubeassociation.org/persons/2021HUGO01) | 13.09754390 |
 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) | 13.14173750 |
 | [Yuki Tanaka (田中悠樹)](https://www.worldcubeassociation.org/persons/2010TANA02) | 13.14480909 |
+| [Joey Day](https://www.worldcubeassociation.org/persons/2022DAYJ01) | 13.25881395 |
 | [Ben Tibbetts](https://www.worldcubeassociation.org/persons/2017TIBB01) | 13.31722308 |
 | [Cameron Miller (梅克龍)](https://www.worldcubeassociation.org/persons/2018MILL08) | 13.42445000 |
 | [Isaac Myers](https://www.worldcubeassociation.org/persons/2015MYER02) | 13.43355283 |
-| [Joey Day](https://www.worldcubeassociation.org/persons/2022DAYJ01) | 13.59274048 |
 | [Jaione Bengoetxea Azurmendi](https://www.worldcubeassociation.org/persons/2023AZUR01) | 13.59400000 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 13.69648182 |
 | [Nelson Rodrigo Rios](https://www.worldcubeassociation.org/persons/2019RIOS01) | 13.70128000 |
 | [Pedro Miranda Moreira](https://www.worldcubeassociation.org/persons/2014MORE05) | 13.73026190 |
 | [Matic Omulec](https://www.worldcubeassociation.org/persons/2010OMUL02) | 13.80476087 |
 | [Dominik Vidaković](https://www.worldcubeassociation.org/persons/2013VIDA03) | 13.81945000 |
+| [Cade Beck](https://www.worldcubeassociation.org/persons/2018BECK05) | 13.94392025 |
 | [Daniel Sheppard](https://www.worldcubeassociation.org/persons/2009SHEP01) | 14.00795789 |
 | [Bence Kiácz](https://www.worldcubeassociation.org/persons/2016KIAC01) | 14.11270263 |
 | [Dimitris Passas](https://www.worldcubeassociation.org/persons/2011PASS01) | 14.12573333 |
-| [Cade Beck](https://www.worldcubeassociation.org/persons/2018BECK05) | 14.13251026 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 14.21184821 |
 | [Tyler Gatenby](https://www.worldcubeassociation.org/persons/2024GATE05) | 14.23006471 |
 | [Amelia Zakrzewska](https://www.worldcubeassociation.org/persons/2012ZAKR01) | 14.32710800 |
 | [Sebastian Robbins](https://www.worldcubeassociation.org/persons/2014ROBB01) | 14.33924211 |
 | [Leon Schmidtchen](https://www.worldcubeassociation.org/persons/2010SCHM01) | 14.36710667 |
-| [Sarah Strong](https://www.worldcubeassociation.org/persons/2007STRO01) | 14.52171959 |
 | [Javid Nabizade](https://www.worldcubeassociation.org/persons/2015NABI01) | 14.54676812 |
 | [Remo Pihel](https://www.worldcubeassociation.org/persons/2017PIHE01) | 14.68384000 |
 | [Alex Lehman](https://www.worldcubeassociation.org/persons/2015LEHM01) | 14.79221209 |
@@ -187,6 +186,7 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Samuel Mema](https://www.worldcubeassociation.org/persons/2018MEMA01) | 14.86385000 |
 | [Leo Lindqvist](https://www.worldcubeassociation.org/persons/2017LIND01) | 15.05366721 |
 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 15.05386000 |
+| [Sarah Strong](https://www.worldcubeassociation.org/persons/2007STRO01) | 15.05773154 |
 | [Linus Frész](https://www.worldcubeassociation.org/persons/2011FRES01) | 15.05990213 |
 | [Nicholas McKee](https://www.worldcubeassociation.org/persons/2015MCKE02) | 15.12188806 |
 | [Andreas Pung](https://www.worldcubeassociation.org/persons/2009PUNG01) | 15.14645263 |
@@ -215,17 +215,16 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Ming Dao Ting](https://www.worldcubeassociation.org/persons/2018TING05) | 16.27890000 |
 | [Antonio Gerardo de Castro Costa Filho](https://www.worldcubeassociation.org/persons/2023FILH05) | 16.35070000 |
 | [Nupur Khandelwal](https://www.worldcubeassociation.org/persons/2022KHAN05) | 16.39126000 |
-| [Thomas Schukraft](https://www.worldcubeassociation.org/persons/2018SCHU17) | 16.39282241 |
 | [Zachary White](https://www.worldcubeassociation.org/persons/2010WHIT05) | 16.40043913 |
 | [Orion Donovan](https://www.worldcubeassociation.org/persons/2016DONO02) | 16.46958800 |
 | [Matyáš Krejcárek](https://www.worldcubeassociation.org/persons/2023KREJ01) | 16.49888333 |
 | [Sebastian Carrillo](https://www.worldcubeassociation.org/persons/2018CARR07) | 16.50768000 |
 | [Franklin Pham](https://www.worldcubeassociation.org/persons/2020PHAM01) | 16.57010588 |
 | [Laura Holzhauer](https://www.worldcubeassociation.org/persons/2016HOLZ01) | 16.57758269 |
-| [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) | 16.73884178 |
 | [Dylan Govic](https://www.worldcubeassociation.org/persons/2015GOVI01) | 16.78736795 |
 | [Jaden Thompson](https://www.worldcubeassociation.org/persons/2016THOM01) | 16.80421481 |
 | [Sam van Vliet](https://www.worldcubeassociation.org/persons/2018VLIE02) | 16.89618889 |
+| [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) | 17.00385427 |
 | [Scott Hunter](https://www.worldcubeassociation.org/persons/2024HUNT04) | 17.00750213 |
 | [Andrei Solntsev](https://www.worldcubeassociation.org/persons/2018SOLN01) | 17.09550588 |
 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 17.17302778 |
@@ -239,9 +238,11 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Ny Aina Toky Mahenina Rakotondrazafy](https://www.worldcubeassociation.org/persons/2019RAKO15) | 17.41530000 |
 | [Eleanor Sinnott](https://www.worldcubeassociation.org/persons/2016SINN01) | 17.54590594 |
 | [Fletcher Berry](https://www.worldcubeassociation.org/persons/2018BERR01) | 17.63629310 |
+| [Thomas Schukraft](https://www.worldcubeassociation.org/persons/2018SCHU17) | 17.71476610 |
 | [James Parker](https://www.worldcubeassociation.org/persons/2023PARK57) | 17.73758571 |
 | [Danila Rogozhnikov (Данила Рогожников)](https://www.worldcubeassociation.org/persons/2018ROGO03) | 17.75710000 |
 | [Coleton Pleiss](https://www.worldcubeassociation.org/persons/2017PLEI01) | 18.00496667 |
+| [Samuel Baird](https://www.worldcubeassociation.org/persons/2016BAIR01) | 18.00704737 |
 | [Glenn Koster](https://www.worldcubeassociation.org/persons/2022JRGL01) | 18.00975789 |
 | [Seth Talbot](https://www.worldcubeassociation.org/persons/2015TALB01) | 18.06682075 |
 | [Amitai Ziv](https://www.worldcubeassociation.org/persons/2022ZIVA01) | 18.09560385 |
@@ -255,7 +256,6 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Rustin Haderlie](https://www.worldcubeassociation.org/persons/2017HADE01) | 18.44312917 |
 | [Daniel David Mizen](https://www.worldcubeassociation.org/persons/2022MIZE01) | 18.46596364 |
 | [Tomáš Nguyen](https://www.worldcubeassociation.org/persons/2014QUYN02) | 18.47764000 |
-| [Samuel Baird](https://www.worldcubeassociation.org/persons/2016BAIR01) | 18.51442973 |
 | [Angelo Zhang](https://www.worldcubeassociation.org/persons/2014ZHAN01) | 18.58965000 |
 | [Annika Stein](https://www.worldcubeassociation.org/persons/2014STEI03) | 18.63164419 |
 | [Manuel Popayán](https://www.worldcubeassociation.org/persons/2017POPA01) | 18.79726074 |
@@ -293,7 +293,6 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Jae Park](https://www.worldcubeassociation.org/persons/2015PARK24) | 21.59382121 |
 | [Seán O'Toole](https://www.worldcubeassociation.org/persons/2017OTOO03) | 21.66152540 |
 | [Oliver Hexter](https://www.worldcubeassociation.org/persons/2022HEXT01) | 21.66288554 |
-| [Abhimanyu Singhal (अभिमन्यु सिंघल)](https://www.worldcubeassociation.org/persons/2013SING12) | 21.73127481 |
 | [Ethan Pride](https://www.worldcubeassociation.org/persons/2014PRID01) | 21.80176364 |
 | [Shain Papalotl Longbehn](https://www.worldcubeassociation.org/persons/2020LONG05) | 21.82681264 |
 | [Nitin Subramanian](https://www.worldcubeassociation.org/persons/2014SUBR04) | 21.83450556 |
@@ -301,6 +300,7 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Louis Meunier](https://www.worldcubeassociation.org/persons/2016MEUN01) | 21.96954828 |
 | [Shawn Parker](https://www.worldcubeassociation.org/persons/2024PARK60) | 22.02863600 |
 | [Chris Chi](https://www.worldcubeassociation.org/persons/2014CHIC01) | 22.14587895 |
+| [Abhimanyu Singhal (अभिमन्यु सिंघल)](https://www.worldcubeassociation.org/persons/2013SING12) | 22.26551176 |
 | [Shane Grogan](https://www.worldcubeassociation.org/persons/2011GROG02) | 22.30042672 |
 | [Payton Corey](https://www.worldcubeassociation.org/persons/2023CORE02) | 22.33341667 |
 | [Sam Spendla](https://www.worldcubeassociation.org/persons/2015SPEN01) | 22.39113232 |
@@ -348,9 +348,7 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Braden Richards](https://www.worldcubeassociation.org/persons/2017RICH02) | 24.46006649 |
 | [Jair Sosa](https://www.worldcubeassociation.org/persons/2018SOSA08) | 24.48195000 |
 | [Elian Beguec](https://www.worldcubeassociation.org/persons/2014BEGU01) | 24.48990000 |
-| [Anton Piau](https://www.worldcubeassociation.org/persons/2008PIAU01) | 24.49216000 |
 | [Brandon Reichman](https://www.worldcubeassociation.org/persons/2015REIC02) | 24.51059032 |
-| [Baocheng Wu (吴宝城)](https://www.worldcubeassociation.org/persons/2014WUBA01) | 24.51996842 |
 | [Karol Ľupták](https://www.worldcubeassociation.org/persons/2023UPTA01) | 24.81733750 |
 | [José Garrido](https://www.worldcubeassociation.org/persons/2009GARR01) | 24.92002000 |
 | [Wilson Li (李超雄)](https://www.worldcubeassociation.org/persons/2017LIWI03) | 24.93096923 |
@@ -360,7 +358,9 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Ryan Schock](https://www.worldcubeassociation.org/persons/2018SCHO07) | 25.21162000 |
 | [Leia Jiang](https://www.worldcubeassociation.org/persons/2014JIAN10) | 25.26078095 |
 | [Alexandre Ondet](https://www.worldcubeassociation.org/persons/2017ONDE01) | 25.28909818 |
+| [Anton Piau](https://www.worldcubeassociation.org/persons/2008PIAU01) | 25.35506543 |
 | [Valentin Hoffmann](https://www.worldcubeassociation.org/persons/2011HOFF02) | 25.42392083 |
+| [Baocheng Wu (吴宝城)](https://www.worldcubeassociation.org/persons/2014WUBA01) | 25.44115690 |
 | [Marlon de V. Marques](https://www.worldcubeassociation.org/persons/2014MARQ02) | 25.52687049 |
 | [Benjamin Gottschalk](https://www.worldcubeassociation.org/persons/2016GOTT01) | 25.59338852 |
 | [Bruno da Silva Neves](https://www.worldcubeassociation.org/persons/2023NEVE02) | 25.60315405 |
@@ -372,20 +372,16 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Heron Sato](https://www.worldcubeassociation.org/persons/2011SATO01) | 25.89733030 |
 | [Rue Clippinger](https://www.worldcubeassociation.org/persons/2016CLIP01) | 25.91874091 |
 | [Dennis Rosero](https://www.worldcubeassociation.org/persons/2010ROSE03) | 25.96522212 |
-| [Jici Liu (刘纪赐)](https://www.worldcubeassociation.org/persons/2009LIUJ04) | 25.99541613 |
 | [Zach Ridall](https://www.worldcubeassociation.org/persons/2018RIDA01) | 26.12621348 |
 | [Nancy Hartman](https://www.worldcubeassociation.org/persons/2017HART11) | 26.15461348 |
 | [Keenan Johnson](https://www.worldcubeassociation.org/persons/2016JOHN30) | 26.16309333 |
 | [Atlas Alerre](https://www.worldcubeassociation.org/persons/2018ALER01) | 26.29108125 |
 | [Daniel Schreiber Guimarães](https://www.worldcubeassociation.org/persons/2018GUIM02) | 26.32344615 |
 | [Philippe Virouleau](https://www.worldcubeassociation.org/persons/2008VIRO01) | 26.43995424 |
-| [Étienne Aubry](https://www.worldcubeassociation.org/persons/2018AUBR01) | 26.46805833 |
 | [Caleb Torres](https://www.worldcubeassociation.org/persons/2016TORR12) | 26.51374000 |
 | [Lucas Naim Zvinys](https://www.worldcubeassociation.org/persons/2023ZVIN01) | 26.60624545 |
-| [Michelle Brewster](https://www.worldcubeassociation.org/persons/2016BREW04) | 26.72552059 |
 | [Pedro Azevedo](https://www.worldcubeassociation.org/persons/2018AZEV03) | 26.73358393 |
 | [Rotem Kagan](https://www.worldcubeassociation.org/persons/2022KAGA01) | 26.81232000 |
-| [Zeke Mackay](https://www.worldcubeassociation.org/persons/2015MACK06) | 26.98883303 |
 | [Francisco Thales Rocha Sousa](https://www.worldcubeassociation.org/persons/2013SOUS03) | 27.02098667 |
 | [Jason White](https://www.worldcubeassociation.org/persons/2016WHIT16) | 27.05766944 |
 | [Ryan Driscoll](https://www.worldcubeassociation.org/persons/2015DRIS02) | 27.07104000 |
@@ -396,6 +392,8 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Kabyanil Talukdar](https://www.worldcubeassociation.org/persons/2013TALU01) | 27.47810000 |
 | [Preston Schwartz](https://www.worldcubeassociation.org/persons/2019SCHW07) | 27.49000000 |
 | [Keunsoo Heo (허근수)](https://www.worldcubeassociation.org/persons/2014HEOG01) | 27.56670625 |
+| [Zeke Mackay](https://www.worldcubeassociation.org/persons/2015MACK06) | 27.60154818 |
+| [Jici Liu (刘纪赐)](https://www.worldcubeassociation.org/persons/2009LIUJ04) | 27.61896250 |
 | [Michael S. Lander](https://www.worldcubeassociation.org/persons/2018LAND03) | 27.62963500 |
 | [Marios Kasparis](https://www.worldcubeassociation.org/persons/2022KASP05) | 27.64816667 |
 | [João Gabriel de Aguiar Milani](https://www.worldcubeassociation.org/persons/2011MILA02) | 27.66281667 |
@@ -415,21 +413,21 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Michael Larsen](https://www.worldcubeassociation.org/persons/2017LARS03) | 28.22677416 |
 | [Fernando Martins](https://www.worldcubeassociation.org/persons/2018MART35) | 28.40438696 |
 | [Daniel Fraser](https://www.worldcubeassociation.org/persons/2020FRAS02) | 28.48191702 |
-| [Robert Alan Marks](https://www.worldcubeassociation.org/persons/2024MARK03) | 28.50813600 |
 | [Tim Reynolds](https://www.worldcubeassociation.org/persons/2005REYN01) | 28.51512917 |
 | [Charles-Olivier Rivard](https://www.worldcubeassociation.org/persons/2019RIVA02) | 28.56866667 |
 | [Rémi Chrétien](https://www.worldcubeassociation.org/persons/2016CHRE01) | 28.58035957 |
 | [Vianne Chang](https://www.worldcubeassociation.org/persons/2017CHAN47) | 28.64327049 |
 | [Dror Vomberg](https://www.worldcubeassociation.org/persons/2003VOMB01) | 28.64390000 |
+| [Michelle Brewster](https://www.worldcubeassociation.org/persons/2016BREW04) | 28.65872000 |
 | [Lachlan Cooke](https://www.worldcubeassociation.org/persons/2021COOK03) | 28.65939091 |
 | [Jeremy Falanga](https://www.worldcubeassociation.org/persons/2024FALA01) | 28.69738182 |
 | [Gabe McBee](https://www.worldcubeassociation.org/persons/2016MCBE02) | 28.70425000 |
 | [Philippe Lucien](https://www.worldcubeassociation.org/persons/2011LUCI01) | 28.84322857 |
 | [Cady Shields](https://www.worldcubeassociation.org/persons/2014SHIE03) | 28.85848732 |
-| [Chris Martin](https://www.worldcubeassociation.org/persons/2013MART03) | 28.93419179 |
 | [Javier Enrique Guillen Ibarra](https://www.worldcubeassociation.org/persons/2016IBAR02) | 29.02500000 |
 | [Michael Conard](https://www.worldcubeassociation.org/persons/2013CONA01) | 29.08060938 |
 | [Dalton Padgett](https://www.worldcubeassociation.org/persons/2015PADG01) | 29.17038788 |
+| [Chris Martin](https://www.worldcubeassociation.org/persons/2013MART03) | 29.17751264 |
 | [Maxime Lefebvre](https://www.worldcubeassociation.org/persons/2019LEFE02) | 29.19738909 |
 | [Roger Nataniel Issassa dos Santos](https://www.worldcubeassociation.org/persons/2023SANT32) | 29.20774286 |
 | [Matt Hudon](https://www.worldcubeassociation.org/persons/2018HUDO01) | 29.36904333 |
@@ -438,7 +436,6 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Jonathan Pelser](https://www.worldcubeassociation.org/persons/2022PELS01) | 29.60355000 |
 | [Samuel Martin](https://www.worldcubeassociation.org/persons/2019MART21) | 29.63176061 |
 | [Jang SeokWon (장석원)](https://www.worldcubeassociation.org/persons/2015SUCK01) | 29.68351000 |
-| [Will Russo](https://www.worldcubeassociation.org/persons/2015RUSS03) | 29.83827010 |
 | [Matt Lee](https://www.worldcubeassociation.org/persons/2016LEEM02) | 29.94055000 |
 | [Carter Kucala](https://www.worldcubeassociation.org/persons/2015KUCA01) | 29.97669101 |
 | [Tyler Williams](https://www.worldcubeassociation.org/persons/2017WILL05) | 30.04139872 |
@@ -450,8 +447,8 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Steven Wintringham](https://www.worldcubeassociation.org/persons/2015WINT02) | 30.24108810 |
 | [Ryan Pilat](https://www.worldcubeassociation.org/persons/2016PILA03) | 30.29099265 |
 | [Ale Restrepo](https://www.worldcubeassociation.org/persons/2017ECHE04) | 30.33713214 |
-| [Tristan Patrick](https://www.worldcubeassociation.org/persons/2016PATR03) | 30.37372319 |
 | [Claudio Andre Gomez Villca](https://www.worldcubeassociation.org/persons/2017VILL42) | 30.38780000 |
+| [Will Russo](https://www.worldcubeassociation.org/persons/2015RUSS03) | 30.49693571 |
 | [Hikmət Mürsəlzadə](https://www.worldcubeassociation.org/persons/2015MURS01) | 30.52805000 |
 | [Baiqiang Dong (董百强)](https://www.worldcubeassociation.org/persons/2008DONG06) | 30.56486429 |
 | [Joshua Feran](https://www.worldcubeassociation.org/persons/2011FERA01) | 30.71398788 |
@@ -460,13 +457,16 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Tanai Chaikraveephand (ธนัย ชัยกระวีพันธ์)](https://www.worldcubeassociation.org/persons/2009CHAI01) | 30.88799703 |
 | [Ruby van Vliet](https://www.worldcubeassociation.org/persons/2018VLIE03) | 30.99427692 |
 | [Paul Luciw](https://www.worldcubeassociation.org/persons/2015LUCI02) | 31.01040370 |
+| [Robert Alan Marks](https://www.worldcubeassociation.org/persons/2024MARK03) | 31.04195769 |
 | [Alex Seidler](https://www.worldcubeassociation.org/persons/2007SEID01) | 31.11808750 |
 | [Jan Křížka](https://www.worldcubeassociation.org/persons/2018KRIZ01) | 31.12160926 |
 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) | 31.13760000 |
 | [Jules Desjardin](https://www.worldcubeassociation.org/persons/2010DESJ01) | 31.22072000 |
+| [Tristan Patrick](https://www.worldcubeassociation.org/persons/2016PATR03) | 31.28820571 |
 | [Pauline Bonnaudet](https://www.worldcubeassociation.org/persons/2009BONN01) | 31.36396774 |
 | [James Holdsworth](https://www.worldcubeassociation.org/persons/2015HOLD01) | 31.36549194 |
 | [Cailyn Sinclair](https://www.worldcubeassociation.org/persons/2016HOOV01) | 31.43142200 |
+| [Étienne Aubry](https://www.worldcubeassociation.org/persons/2018AUBR01) | 31.69263077 |
 | [Nathan Graves](https://www.worldcubeassociation.org/persons/2014GRAV02) | 31.71033824 |
 | [Kristopher De Asis](https://www.worldcubeassociation.org/persons/2008ASIS01) | 31.74588776 |
 | [Hari Anirudh](https://www.worldcubeassociation.org/persons/2013ANIR01) | 31.76092500 |
@@ -490,12 +490,11 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Paula Castro](https://www.worldcubeassociation.org/persons/2023CAST48) | 32.93208125 |
 | [Damian Wilding](https://www.worldcubeassociation.org/persons/2014WILD03) | 32.95844286 |
 | [Lester Santos](https://www.worldcubeassociation.org/persons/2007SANT01) | 33.14656000 |
-| [Ulrik Bredland](https://www.worldcubeassociation.org/persons/2012BRED01) | 33.15907851 |
 | [Matthew Dickman](https://www.worldcubeassociation.org/persons/2013DICK01) | 33.16355508 |
 | [Evan Brown](https://www.worldcubeassociation.org/persons/2013BROW04) | 33.29548889 |
 | [Ruby Lu (卢红)](https://www.worldcubeassociation.org/persons/2022LURU01) | 33.46577521 |
-| [Stone Payne](https://www.worldcubeassociation.org/persons/2018SIMP06) | 33.47407800 |
 | [Simon Kellum](https://www.worldcubeassociation.org/persons/2016KELL12) | 33.52086552 |
+| [Ulrik Bredland](https://www.worldcubeassociation.org/persons/2012BRED01) | 33.66095082 |
 | [Shmulik Kachuriner](https://www.worldcubeassociation.org/persons/2017KACH04) | 33.69874211 |
 | [Margot Audero](https://www.worldcubeassociation.org/persons/2017MARR02) | 33.70853659 |
 | [Adam Śmigaj](https://www.worldcubeassociation.org/persons/2021SMIG01) | 33.75083333 |
@@ -510,16 +509,17 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Steven Kearns](https://www.worldcubeassociation.org/persons/2015KEAR01) | 34.36944000 |
 | [Vladislavs Baranovs](https://www.worldcubeassociation.org/persons/2012BARA03) | 34.39271667 |
 | [Đorđe Timotijević](https://www.worldcubeassociation.org/persons/2016TIMO02) | 34.39702143 |
-| [Ming Zheng (郑鸣)](https://www.worldcubeassociation.org/persons/2009ZHEN11) | 34.41461702 |
 | [Artem Kuminov](https://www.worldcubeassociation.org/persons/2017KUMI02) | 34.44618571 |
 | [Daniel Houghton](https://www.worldcubeassociation.org/persons/2016HOUG03) | 34.51344754 |
 | [Stone Amsbaugh](https://www.worldcubeassociation.org/persons/2018AMSB02) | 34.53670256 |
 | [Mitchell Lane](https://www.worldcubeassociation.org/persons/2010LANE02) | 34.54621771 |
+| [Stone Payne](https://www.worldcubeassociation.org/persons/2018SIMP06) | 34.66845882 |
 | [Rotem Ifrach](https://www.worldcubeassociation.org/persons/2014IFRA01) | 34.87050426 |
 | [Beste Cifci](https://www.worldcubeassociation.org/persons/2023CIFC01) | 34.87288889 |
 | [Zak Kenny](https://www.worldcubeassociation.org/persons/2016KENN01) | 34.95923402 |
 | [Nikolai Masson (Николай Массон)](https://www.worldcubeassociation.org/persons/2011MASS01) | 35.08761143 |
 | [Lorenzo Vigani Poli](https://www.worldcubeassociation.org/persons/2007POLI01) | 35.13765333 |
+| [Ming Zheng (郑鸣)](https://www.worldcubeassociation.org/persons/2009ZHEN11) | 35.13844336 |
 | [Mason Langenderfer](https://www.worldcubeassociation.org/persons/2013LANG03) | 35.20094483 |
 | [Jayden McNeill](https://www.worldcubeassociation.org/persons/2012MCNE01) | 35.27453846 |
 | [Charlie van Ooran](https://www.worldcubeassociation.org/persons/2017OORA01) | 35.39628125 |
@@ -528,7 +528,6 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Gustavo Agudelo Henao](https://www.worldcubeassociation.org/persons/2024HENA04) | 35.53562500 |
 | [Matheus Casassa](https://www.worldcubeassociation.org/persons/2017VIAN01) | 35.62052877 |
 | [Natán Riggenbach](https://www.worldcubeassociation.org/persons/2011RIGG03) | 35.62873333 |
-| [Gabriel Otávio Barreto da Silva](https://www.worldcubeassociation.org/persons/2019SILV94) | 35.77970000 |
 | [Ethan Gauci](https://www.worldcubeassociation.org/persons/2017GAUC01) | 35.85026000 |
 | [Akula Sai Kumar](https://www.worldcubeassociation.org/persons/2012KUMA02) | 35.97150179 |
 | [Jesse Mailloux](https://www.worldcubeassociation.org/persons/2014MAIL01) | 36.04588085 |
@@ -544,7 +543,6 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 36.58157568 |
 | [Jacob Oliver Bruun](https://www.worldcubeassociation.org/persons/2018BRUU01) | 36.63275263 |
 | [Ricky Martin](https://www.worldcubeassociation.org/persons/2017MART29) | 36.64039206 |
-| [Nguyễn Hải Dương](https://www.worldcubeassociation.org/persons/2018DUON07) | 36.65828462 |
 | [Myles Jarman](https://www.worldcubeassociation.org/persons/2016JARM01) | 36.70869872 |
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 36.71327742 |
 | [Peter Preston](https://www.worldcubeassociation.org/persons/2017PRES02) | 36.80552500 |
@@ -580,18 +578,16 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Juan Felipe Gómez López](https://www.worldcubeassociation.org/persons/2021LOPE01) | 38.87063611 |
 | [Pedro Santos Guimarães](https://www.worldcubeassociation.org/persons/2007GUIM01) | 38.88206429 |
 | [Israel Machado Soares](https://www.worldcubeassociation.org/persons/2011SOAR01) | 38.96300000 |
-| [Malikai Bass](https://www.worldcubeassociation.org/persons/2024BASS05) | 39.05673333 |
 | [Luke Meszar](https://www.worldcubeassociation.org/persons/2016MESZ01) | 39.09782750 |
 | [Hippolyte Moreau](https://www.worldcubeassociation.org/persons/2008MORE02) | 39.15724792 |
-| [Thales Araújo de Souza](https://www.worldcubeassociation.org/persons/2017SOUZ14) | 39.19370000 |
 | [Derek Herrera](https://www.worldcubeassociation.org/persons/2018HERR19) | 39.20839545 |
-| [Gaurav Bachani](https://www.worldcubeassociation.org/persons/2017BACH09) | 39.36618679 |
 | [Saiyam Jain](https://www.worldcubeassociation.org/persons/2015JAIN21) | 39.37974651 |
-| [Patrick Kleverlaan](https://www.worldcubeassociation.org/persons/2019KLEV01) | 39.49314135 |
+| [Gaurav Bachani](https://www.worldcubeassociation.org/persons/2017BACH09) | 39.64315607 |
 | [Calvin Nielson](https://www.worldcubeassociation.org/persons/2014NIEL03) | 39.70757136 |
 | [Bryan Gan Tze Yang (顏子洋)](https://www.worldcubeassociation.org/persons/2016YANG83) | 39.83778636 |
 | [Joseph Daniel Blas Sanchez](https://www.worldcubeassociation.org/persons/2016SANC08) | 39.86945882 |
 | [Nico Bezzerides](https://www.worldcubeassociation.org/persons/2019BEZZ01) | 39.87260000 |
+| [Patrick Kleverlaan](https://www.worldcubeassociation.org/persons/2019KLEV01) | 39.90280075 |
 | [Patrick Ponce](https://www.worldcubeassociation.org/persons/2012PONC02) | 39.96429474 |
 | [Hoe Zi Yang](https://www.worldcubeassociation.org/persons/2012YANG01) | 39.97513462 |
 | [David Vujasić](https://www.worldcubeassociation.org/persons/2015VUJA01) | 39.98599714 |
@@ -607,8 +603,10 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Tyler Rose](https://www.worldcubeassociation.org/persons/2022ROSE07) | 40.47966735 |
 | [Kasparas Lienys](https://www.worldcubeassociation.org/persons/2018LIEN01) | 40.62542778 |
 | [Noémie Delaby](https://www.worldcubeassociation.org/persons/2017THIO01) | 40.64281111 |
+| [Thales Araújo de Souza](https://www.worldcubeassociation.org/persons/2017SOUZ14) | 40.71850435 |
 | [Lucas Ichiro Yunomae](https://www.worldcubeassociation.org/persons/2014YUNO01) | 40.75972667 |
 | [Shamil Magomedov](https://www.worldcubeassociation.org/persons/2017MAGO02) | 40.76936923 |
+| [Nguyễn Hải Dương](https://www.worldcubeassociation.org/persons/2018DUON07) | 40.78180000 |
 | [Christian Saenz Valdivia](https://www.worldcubeassociation.org/persons/2013VALD02) | 40.80426667 |
 | [Aryan Malhotra](https://www.worldcubeassociation.org/persons/2018SETH01) | 40.84743750 |
 | [Lennon Hughes](https://www.worldcubeassociation.org/persons/2017HUGH04) | 40.94362222 |
@@ -616,8 +614,6 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Coleman Vaughn](https://www.worldcubeassociation.org/persons/2016VAUG03) | 40.99742000 |
 | [Matthieu Le Roy](https://www.worldcubeassociation.org/persons/2022ROYM01) | 41.00037500 |
 | [Andres Felipe Rodríguez Londoño](https://www.worldcubeassociation.org/persons/2019LOND02) | 41.00897368 |
-| [Muhammad Syahmi](https://www.worldcubeassociation.org/persons/2010SYAH03) | 41.06104643 |
-| [Felipe Cardim](https://www.worldcubeassociation.org/persons/2016CARD06) | 41.08100909 |
 | [Plamen Mahladzhanov](https://www.worldcubeassociation.org/persons/2016MAHL01) | 41.11083333 |
 | [Elijah Brown](https://www.worldcubeassociation.org/persons/2015BROW03) | 41.19577636 |
 | [David Krasne](https://www.worldcubeassociation.org/persons/2023KRAS01) | 41.20153214 |
@@ -629,24 +625,27 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Dallas McNeil](https://www.worldcubeassociation.org/persons/2017MCNE01) | 41.70942857 |
 | [Shaun Mack](https://www.worldcubeassociation.org/persons/2018MACK04) | 41.75502857 |
 | [Pranav Dandgaval](https://www.worldcubeassociation.org/persons/2017DAND01) | 41.82572459 |
-| [Andrés Hisashi Suzuki Cabrera](https://www.worldcubeassociation.org/persons/2016SUZU03) | 41.89545571 |
 | [Will Callan](https://www.worldcubeassociation.org/persons/2012CALL01) | 41.98639773 |
 | [Kevin Veronneau](https://www.worldcubeassociation.org/persons/2015VERO02) | 42.08278333 |
+| [Muhammad Syahmi](https://www.worldcubeassociation.org/persons/2010SYAH03) | 42.10396897 |
 | [Nathan Dwyer](https://www.worldcubeassociation.org/persons/2011DWYE02) | 42.11401000 |
 | [Martin Henry](https://www.worldcubeassociation.org/persons/2013HENR01) | 42.18376053 |
 | [Fiona Wang](https://www.worldcubeassociation.org/persons/2015WANF02) | 42.23113191 |
+| [Felipe Cardim](https://www.worldcubeassociation.org/persons/2016CARD06) | 42.26559778 |
 | [José Augusto Almeida da Silva](https://www.worldcubeassociation.org/persons/2023SILV92) | 42.28033333 |
 | [Lachlan Manson](https://www.worldcubeassociation.org/persons/2023MANS04) | 42.52537568 |
+| [Andrés Hisashi Suzuki Cabrera](https://www.worldcubeassociation.org/persons/2016SUZU03) | 42.63478028 |
 | [Borislav Marchovski](https://www.worldcubeassociation.org/persons/2012MARC01) | 42.67362069 |
 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 42.80165593 |
 | [Divnoor Bajwa](https://www.worldcubeassociation.org/persons/2016BAJW01) | 42.85848000 |
 | [Maximiliano Perez Madrid](https://www.worldcubeassociation.org/persons/2017MADR01) | 42.99580417 |
 | [Brandon Harnish](https://www.worldcubeassociation.org/persons/2009HARN01) | 43.03086429 |
 | [Gabriel Gowman](https://www.worldcubeassociation.org/persons/2022GOWM01) | 43.06916111 |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 43.07811598 |
 | [Nolan Lata Yiu](https://www.worldcubeassociation.org/persons/2016YIUN01) | 43.13887358 |
 | [Regan Roberts](https://www.worldcubeassociation.org/persons/2021ROBE04) | 43.14257429 |
 | [Eng Dickson (黄迪胜)](https://www.worldcubeassociation.org/persons/2016DICK03) | 43.18644706 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 43.31134045 |
+| [Malikai Bass](https://www.worldcubeassociation.org/persons/2024BASS05) | 43.31294615 |
 | [António Gomes](https://www.worldcubeassociation.org/persons/2014GOME07) | 43.41320000 |
 | [Leonardo Sánchez Del Toro](https://www.worldcubeassociation.org/persons/2016TORO03) | 43.44107778 |
 | [Corey Sakowski](https://www.worldcubeassociation.org/persons/2011SAKO01) | 43.46727778 |
@@ -672,6 +671,7 @@ This statistic shows the average results submission time by delegate, time is ca
 | [James Dyer](https://www.worldcubeassociation.org/persons/2019DYER01) | 45.21295833 |
 | [Javier Gonzalez-Napoleoni](https://www.worldcubeassociation.org/persons/2011GONZ04) | 45.32514426 |
 | [Daniel M. James](https://www.worldcubeassociation.org/persons/2012JAME04) | 45.32809333 |
+| [Gabriel Otávio Barreto da Silva](https://www.worldcubeassociation.org/persons/2019SILV94) | 45.40082500 |
 | [Todor Enikov](https://www.worldcubeassociation.org/persons/2012ENIK01) | 45.56859412 |
 | [Ryan H. Lee](https://www.worldcubeassociation.org/persons/2023LEER01) | 45.59735000 |
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | 45.60507740 |
@@ -701,7 +701,6 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Mitchell Anderson](https://www.worldcubeassociation.org/persons/2022ANDE01) | 47.69329130 |
 | [Ryland Wilson](https://www.worldcubeassociation.org/persons/2015WILS05) | 47.69909000 |
 | [Jakub Jurika](https://www.worldcubeassociation.org/persons/2023JURI01) | 47.72625833 |
-| [João Vinícius Santos](https://www.worldcubeassociation.org/persons/2016SANT66) | 48.22770122 |
 | [João Pedro dos Santos Costa](https://www.worldcubeassociation.org/persons/2016COST03) | 48.46830000 |
 | [Jakob Jernsletten](https://www.worldcubeassociation.org/persons/2018JERN01) | 48.53063607 |
 | [Conan Mo](https://www.worldcubeassociation.org/persons/2020MOCO01) | 48.66841364 |
@@ -713,23 +712,25 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Ivan Lew Yi Wen (刘义文)](https://www.worldcubeassociation.org/persons/2012WENI01) | 49.00532000 |
 | [Heewon Hwang](https://www.worldcubeassociation.org/persons/2020HWAN01) | 49.07702093 |
 | [Rey Danilo Florez](https://www.worldcubeassociation.org/persons/2023FLOR03) | 49.10360000 |
-| [Komahal Eswaran](https://www.worldcubeassociation.org/persons/2022ESWA01) | 49.15014400 |
 | [Ronny Ricardo Olalla Alava](https://www.worldcubeassociation.org/persons/2018ALAV02) | 49.23030000 |
 | [Jakub Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2014HANU01) | 49.33896667 |
+| [João Vinícius Santos](https://www.worldcubeassociation.org/persons/2016SANT66) | 49.42969036 |
 | [DaYeong Kim (김다영)](https://www.worldcubeassociation.org/persons/2016KIMD05) | 49.49934194 |
 | [Zakarya Otair](https://www.worldcubeassociation.org/persons/2021OTAI01) | 49.52475667 |
 | [Swami Srinivasan](https://www.worldcubeassociation.org/persons/2015SRIN02) | 49.53776000 |
 | [Pedro Luis Mamani Suclla](https://www.worldcubeassociation.org/persons/2015SUCL01) | 49.68347143 |
 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) | 49.73053125 |
 | [Aysha Jamsheer](https://www.worldcubeassociation.org/persons/2017JAMS01) | 49.75534800 |
+| [Komahal Eswaran](https://www.worldcubeassociation.org/persons/2022ESWA01) | 49.91367308 |
 | [Šimon Borovský](https://www.worldcubeassociation.org/persons/2019BORO03) | 50.00125106 |
 | [Hao Do](https://www.worldcubeassociation.org/persons/2017DOHA01) | 50.09836923 |
 | [Seth Rowell](https://www.worldcubeassociation.org/persons/2014ROWE03) | 50.20086250 |
 | [Jaustin Gudbrandsen](https://www.worldcubeassociation.org/persons/2021GUDB01) | 50.21106190 |
-| [Sukesh Kumar](https://www.worldcubeassociation.org/persons/2017KUMA30) | 50.43432969 |
 | [Italo Mateus Cardoso Da Silva](https://www.worldcubeassociation.org/persons/2017SILV44) | 50.49870000 |
+| [Sukesh Kumar](https://www.worldcubeassociation.org/persons/2017KUMA30) | 50.71998462 |
 | [Angelo Giovanni Licetti León](https://www.worldcubeassociation.org/persons/2013LEON05) | 50.98036667 |
 | [Brock Hamann](https://www.worldcubeassociation.org/persons/2012HAMA03) | 50.99800769 |
+| [Casey Ngo](https://www.worldcubeassociation.org/persons/2017NGOC03) | 51.17784444 |
 | [Chandler Pike](https://www.worldcubeassociation.org/persons/2018PIKE01) | 51.27378824 |
 | [Santiago Luis Marfil](https://www.worldcubeassociation.org/persons/2023MARF05) | 51.28180000 |
 | [Felix Williams](https://www.worldcubeassociation.org/persons/2023WILL26) | 51.38853077 |
@@ -746,7 +747,6 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Sanjay Kumar](https://www.worldcubeassociation.org/persons/2022KUMA02) | 52.06875455 |
 | [Leow Yi Jun (廖艺畯)](https://www.worldcubeassociation.org/persons/2010JUNL02) | 52.22849437 |
 | [Chen Kang (亢晨)](https://www.worldcubeassociation.org/persons/2011KANG05) | 52.29531791 |
-| [Mayis Jraghatspanyan](https://www.worldcubeassociation.org/persons/2015JRAG01) | 52.54124444 |
 | [Marco Rota](https://www.worldcubeassociation.org/persons/2009ROTA01) | 52.68130938 |
 | [Nguyễn Khang Minh](https://www.worldcubeassociation.org/persons/2017MINH15) | 52.86976818 |
 | [Tobias Peter](https://www.worldcubeassociation.org/persons/2014PETE03) | 52.88578846 |
@@ -760,15 +760,15 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Vidar Norstein Klungre](https://www.worldcubeassociation.org/persons/2008KLUN01) | 53.86260286 |
 | [Ali Aliyev](https://www.worldcubeassociation.org/persons/2018ALIY01) | 53.88945000 |
 | [Carlo Glod](https://www.worldcubeassociation.org/persons/2017GLOD01) | 54.11735000 |
-| [Casey Ngo](https://www.worldcubeassociation.org/persons/2017NGOC03) | 54.12471176 |
 | [Haiver Lenin Reyes Garcia](https://www.worldcubeassociation.org/persons/2017GARC48) | 54.12643158 |
 | [Serhii Koksharov (Сергій Кокшаров)](https://www.worldcubeassociation.org/persons/2013KOKS01) | 54.23237308 |
 | [Michael (謝富亦)](https://www.worldcubeassociation.org/persons/2017TANM01) | 54.33661000 |
-| [Adrien Neveu](https://www.worldcubeassociation.org/persons/2018NEVE02) | 54.56310769 |
 | [Murillo Gomes Otero](https://www.worldcubeassociation.org/persons/2014OTER01) | 54.64861739 |
+| [Mayis Jraghatspanyan](https://www.worldcubeassociation.org/persons/2015JRAG01) | 54.74367895 |
 | [Hayden Ng (吳宇晞)](https://www.worldcubeassociation.org/persons/2018NGHA02) | 54.93011875 |
 | [Myagmardorj Ulziijargal (Өлзийжаргал Мягмардорж)](https://www.worldcubeassociation.org/persons/2016OLZI01) | 55.04952273 |
 | [Nick Slade](https://www.worldcubeassociation.org/persons/2024SLAD01) | 55.77990000 |
+| [Adrien Neveu](https://www.worldcubeassociation.org/persons/2018NEVE02) | 56.03808519 |
 | [Muhammed Shehzad Khan](https://www.worldcubeassociation.org/persons/2015KHAN18) | 56.33177143 |
 | [Waseem Hoosain](https://www.worldcubeassociation.org/persons/2019HOOS01) | 56.34378333 |
 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) | 56.36132400 |
@@ -786,7 +786,6 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Camilo Lasprilla](https://www.worldcubeassociation.org/persons/2025LASP01) | 57.91652500 |
 | [Eli Maslowski](https://www.worldcubeassociation.org/persons/2023MASL02) | 58.01560000 |
 | [Kilian Farrell](https://www.worldcubeassociation.org/persons/2016FARR02) | 58.03456000 |
-| [Priyanshu Raj](https://www.worldcubeassociation.org/persons/2022RAJP01) | 58.09320000 |
 | [Kittatam Saisaard](https://www.worldcubeassociation.org/persons/2018SAIS01) | 58.10285405 |
 | [David Woner](https://www.worldcubeassociation.org/persons/2008WONE01) | 58.12223333 |
 | [Ihor Kastranets (Ігор Кастранець)](https://www.worldcubeassociation.org/persons/2018KAST02) | 58.14318095 |
@@ -796,13 +795,14 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Arnab Banik](https://www.worldcubeassociation.org/persons/2017BANI03) | 58.61727083 |
 | [Mikus Lembergs](https://www.worldcubeassociation.org/persons/2017LEMB02) | 58.61904667 |
 | [Chris Krueger](https://www.worldcubeassociation.org/persons/2006KRUE01) | 58.66553793 |
-| [Zhiheng Wang (王智恒)](https://www.worldcubeassociation.org/persons/2018WANZ21) | 59.01398485 |
 | [Matteo Colombo](https://www.worldcubeassociation.org/persons/2009COLO03) | 59.17710000 |
+| [Priyanshu Raj](https://www.worldcubeassociation.org/persons/2022RAJP01) | 59.17830714 |
 | [Kayla Brown](https://www.worldcubeassociation.org/persons/2017BROW08) | 59.36430000 |
 | [Emú Ticknor Byrd](https://www.worldcubeassociation.org/persons/2022TICK02) | 59.76685556 |
 | [Areli Rubí Gordillo Martínez](https://www.worldcubeassociation.org/persons/2014MART08) | 59.91762333 |
 | [Juan Nicolás Pinzón Martínez](https://www.worldcubeassociation.org/persons/2016MART84) | 60.25489783 |
 | [Ioannis Papadopoulos](https://www.worldcubeassociation.org/persons/2013PAPA01) | 60.42491826 |
+| [Zhiheng Wang (王智恒)](https://www.worldcubeassociation.org/persons/2018WANZ21) | 60.68676765 |
 | [Ethan Rusnak](https://www.worldcubeassociation.org/persons/2015RUSN01) | 60.82367059 |
 | [Joel Hernández](https://www.worldcubeassociation.org/persons/2007HERN02) | 60.85409492 |
 | [Maria Zhits](https://www.worldcubeassociation.org/persons/2016ZHIT01) | 61.48050833 |
@@ -821,10 +821,10 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Pedro Henrique Tesch](https://www.worldcubeassociation.org/persons/2017TESC01) | 63.18963333 |
 | [Brent Boswell](https://www.worldcubeassociation.org/persons/2015BOSW01) | 63.19377692 |
 | [Xavier Antonio Balderrama](https://www.worldcubeassociation.org/persons/2015BALD03) | 63.26726800 |
-| [Arghadeep Mukherjee](https://www.worldcubeassociation.org/persons/2014MUKH04) | 63.32476364 |
 | [Roman Ostapenko (Роман Остапенко)](https://www.worldcubeassociation.org/persons/2009OSTA01) | 63.47214737 |
 | [Herco Steyn](https://www.worldcubeassociation.org/persons/2025STEY01) | 63.47790000 |
 | [Jack Maddigan](https://www.worldcubeassociation.org/persons/2020MADD02) | 63.69731212 |
+| [Arghadeep Mukherjee](https://www.worldcubeassociation.org/persons/2014MUKH04) | 63.75780435 |
 | [Bruno Fonsêca Coelho Lima](https://www.worldcubeassociation.org/persons/2011LIMA02) | 63.82258889 |
 | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | 63.86763654 |
 | [Alex Davani](https://www.worldcubeassociation.org/persons/2013DAVA01) | 64.06671667 |
@@ -856,7 +856,6 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Ilya Tsiareshka](https://www.worldcubeassociation.org/persons/2012TERE01) | 67.13676552 |
 | [Kyle Van Straaten](https://www.worldcubeassociation.org/persons/2017STRA03) | 67.27721429 |
 | [Michel Andre Gonzaga Quijano](https://www.worldcubeassociation.org/persons/2018QUIJ01) | 67.32007612 |
-| [Kalani Oliveira](https://www.worldcubeassociation.org/persons/2018OLIV28) | 67.59207222 |
 | [Julian Esteban Giraldo Moncada](https://www.worldcubeassociation.org/persons/2025MONC04) | 67.62694000 |
 | [Damir Zhanataev](https://www.worldcubeassociation.org/persons/2017ZHAD01) | 67.69827639 |
 | [Manu Vereecken](https://www.worldcubeassociation.org/persons/2010VERE01) | 67.70679792 |
@@ -872,10 +871,12 @@ This statistic shows the average results submission time by delegate, time is ca
 | [Fangyuan Chang (常方圆)](https://www.worldcubeassociation.org/persons/2009CHAN04) | 68.59199800 |
 | [Slater Metz](https://www.worldcubeassociation.org/persons/2011METZ01) | 68.68440000 |
 | [Mihai Căpăţinescu](https://www.worldcubeassociation.org/persons/2012CAPA01) | 68.77712059 |
+| [Zain Behzaad](https://www.worldcubeassociation.org/persons/2019BEHZ01) | 69.00190000 |
 | [Swaminathan Chandrasekaran](https://www.worldcubeassociation.org/persons/2011CHAN13) | 69.31217143 |
 | [Daniyal Suleimen](https://www.worldcubeassociation.org/persons/2019SULE01) | 69.52926000 |
 | [Éder dos Santos Silva](https://www.worldcubeassociation.org/persons/2009SILV01) | 69.69730000 |
 | [Abhijeet Ghodgaonkar (अभिजीत घोडगावकर)](https://www.worldcubeassociation.org/persons/2013GHOD01) | 69.72749286 |
+| [Kalani Oliveira](https://www.worldcubeassociation.org/persons/2018OLIV28) | 69.76506486 |
 | [Keaton Ellis](https://www.worldcubeassociation.org/persons/2012ELLI01) | 69.85656905 |
 | [Saransh Grover](https://www.worldcubeassociation.org/persons/2014GROV01) | 69.88307419 |
 | [Stepan Dzhurylo (Степан Джурило)](https://www.worldcubeassociation.org/persons/2015DZHU01) | 70.29955238 |

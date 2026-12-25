@@ -5,7 +5,7 @@ title: Delegated a competition in most countries
 ## Delegated a competition in most countries
 This statistic shows the delegates who have delegated a competition in most countries. Multi-location FMC competitions are excluded.
 
-*Generated on 24 December 2026*
+*Generated on 25 December 2026*
 
 | Name | Countries |
 | --- | --- |
@@ -202,6 +202,7 @@ This statistic shows the delegates who have delegated a competition in most coun
 | [Viltė Klioštoraitytė](https://www.worldcubeassociation.org/persons/2021KLIO01) | 3 |
 | [Kalindu Sachintha Wijesundara](https://www.worldcubeassociation.org/persons/2022WIJE02) | 3 |
 | [Maksymilian Gala](https://www.worldcubeassociation.org/persons/2022GALA01) | 3 |
+| [Kévin Ky](https://www.worldcubeassociation.org/persons/2022KYKE01) | 3 |
 | [Yusuf Talha Sayed Karim](https://www.worldcubeassociation.org/persons/2022KARI02) | 3 |
 | [Hussain Merza](https://www.worldcubeassociation.org/persons/2022MERZ01) | 3 |
 | [Wesley Barwinski](https://www.worldcubeassociation.org/persons/2023BARW01) | 3 |
@@ -421,7 +422,6 @@ This statistic shows the delegates who have delegated a competition in most coun
 | [Sherry Tao (陶心仪)](https://www.worldcubeassociation.org/persons/2022TAOS01) | 2 |
 | [Lucas Naim Zvinys](https://www.worldcubeassociation.org/persons/2023ZVIN01) | 2 |
 | [Anthony Kalaya Rush](https://www.worldcubeassociation.org/persons/2022RUSH01) | 2 |
-| [Kévin Ky](https://www.worldcubeassociation.org/persons/2022KYKE01) | 2 |
 | [Lucas Dantas de Sousa](https://www.worldcubeassociation.org/persons/2022SOUS04) | 2 |
 | [Awki Giménez](https://www.worldcubeassociation.org/persons/2023GIME03) | 2 |
 | [Marc Dullemond](https://www.worldcubeassociation.org/persons/2022DULL01) | 2 |
