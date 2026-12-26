@@ -5,7 +5,7 @@ title: Most posted competitions overall
 ## Most posted competitions overall
 This statistic shows people who posted the most competitions.
 
-*Generated on 25 December 2026*
+*Generated on 26 December 2026*
 
 | Person | Posted competitions |
 | --- | --- |
@@ -59,7 +59,7 @@ This statistic shows people who posted the most competitions.
 | [Tim McMahon](https://www.worldcubeassociation.org/persons/2009MCMA01) | 49 |
 | [Jeremy Fleischman](https://www.worldcubeassociation.org/persons/2005FLEI01) | 38 |
 | [Tyson Mao (毛台勝)](https://www.worldcubeassociation.org/persons/2004MAOT02) | 28 |
-| [Marco Yang (杨柯辰)](https://www.worldcubeassociation.org/persons/2017YANG62) | 27 |
+| [Marco Yang (杨柯辰)](https://www.worldcubeassociation.org/persons/2017YANG62) | 28 |
 | [James Ballantine](https://www.worldcubeassociation.org/persons/2018BALL01) | 16 |
 | [Ruud Pollé](https://www.worldcubeassociation.org/persons/2019POLL04) | 14 |
 | [Szymon Brzana](https://www.worldcubeassociation.org/persons/2017BRZA01) | 10 |
